@@ -5,12 +5,8 @@ const WHATSAPP_NUMBER = "573167987496";
 const AGOTADOS_HOY = new Set([
   "sello-rojo",
   "black-label",
-  "double-black-label",
-  "coronita",
-  "club-colombia-lata",
-  "costenita",
-  "aguila-light-lata",
-  "andina-lata"
+  "double-black-label"
+ 
 ]);
 
 // Plantilla para copiar y pegar cuando compres un producto nuevo:

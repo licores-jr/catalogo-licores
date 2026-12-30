@@ -222,8 +222,7 @@ function renderizar() {
       return `
         <article class="card ${disp ? "" : "card-agotada"}">
           <div class="card-img-wrap">
-            <img src="${p.imagen}" alt="${p.nombre}" loading="lazy" onerror="this.src='img/placeholder.jpg'">
-            ${badgeEstado}
+<img src="${p.imagen}" alt="${p.nombre}" loading="lazy" onerror="this.onerror=null;this.style.display='none';">            ${badgeEstado}
           </div>
           <div class="card-body">
             <div class="meta">${p.categoria.toUpperCase()} · ${p.formato} · ${p.volumen}</div>
