@@ -1,0 +1,144 @@
+const WHATSAPP_NUMBER = "573167987496";
+
+// Pon aquí los IDs que quieras marcar como AGOTADOS hoy (sin tocar el resto del catálogo).
+// Si quieres activar todo rápido, déjalo vacío: new Set([])
+const AGOTADOS_HOY = new Set([
+  "sello-rojo",
+  "black-label",
+  "double-black-label",
+  "coronita",
+  "club-colombia-lata",
+  "costenita",
+  "aguila-light-lata",
+  "andina-lata"
+]);
+
+// Plantilla para copiar y pegar cuando compres un producto nuevo:
+// { id: "nuevo-id", nombre: "Nombre", categoria: "whisky", formato: "Botella", volumen: "750 ml", precio: 0, disponible: true, imagen: "img/nuevo.jpg", descripcion: "Descripción breve." }
+
+const PRODUCTOS = [
+  // WHISKYS
+  {
+    id: "buchanans-two-souls",
+    nombre: "Buchanan's Two Souls",
+    categoria: "whisky",
+    formato: "Botella",
+    volumen: "750 ml",
+    precio: 210000,
+    disponible: true,
+    imagen: "img/twoSouls.jpg",
+    descripcion: "Blended Scotch Whisky con notas especiadas y acabado suave."
+  },
+  {
+    id: "buchanans-master",
+    nombre: "Buchanan's Master",
+    categoria: "whisky",
+    formato: "Botella",
+    volumen: "1000 ml / 1L",
+    precio: 240000,
+    disponible: true,
+    imagen: "img/master.jpg",
+    descripcion: "Mezcla equilibrada de maltas seleccionadas, ideal para compartir."
+  },
+  {
+    id: "old-parr-12",
+    nombre: "Old Parr 12 Años",
+    categoria: "whisky",
+    formato: "Botella",
+    volumen: "1L",
+    precio: 190000,
+    disponible: true,
+    imagen: "img/old-parr.jpg",
+    descripcion: "Clásico escocés añejado 12 años con perfil redondo."
+  },
+  {
+    id: "sello-rojo",
+    nombre: "Johnnie Walker Red Label (Sello Rojo)",
+    categoria: "whisky",
+    formato: "Botella",
+    volumen: "750 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/sello-rojo.jpg",
+    descripcion: "Whisky escocés vibrante y especiado, ideal para mezclar."
+  },
+  {
+    id: "black-label",
+    nombre: "Johnnie Walker Black Label",
+    categoria: "whisky",
+    formato: "Botella",
+    volumen: "750 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/black-label.jpg",
+    descripcion: "Añejado 12 años con notas ahumadas, vainilla y fruta seca."
+  },
+  {
+    id: "double-black-label",
+    nombre: "Johnnie Walker Double Black Label",
+    categoria: "whisky",
+    formato: "Botella",
+    volumen: "750 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/double-black.jpg",
+    descripcion: "Intensidad ahumada superior inspirada en Black Label."
+  },
+
+  // CERVEZAS
+  {
+    id: "coronita",
+    nombre: "Coronita",
+    categoria: "cerveza",
+    formato: "Botella",
+    volumen: "210 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/coronita.jpg",
+    descripcion: "Cerveza clara ligera, perfecta para acompañar con limón."
+  },
+  {
+    id: "club-colombia-lata",
+    nombre: "Club Colombia",
+    categoria: "cerveza",
+    formato: "Lata",
+    volumen: "330 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/club-colombia-lata.jpg",
+    descripcion: "Cerveza premium colombiana en lata."
+  },
+  {
+    id: "costenita",
+    nombre: "Costeñita",
+    categoria: "cerveza",
+    formato: "Botella",
+    volumen: "250 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/costenita.jpg",
+    descripcion: "Clásica cerveza costeña en botella."
+  },
+  {
+    id: "aguila-light-lata",
+    nombre: "Águila Light",
+    categoria: "cerveza",
+    formato: "Lata",
+    volumen: "330 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/aguila-light-lata.jpg",
+    descripcion: "Opción refrescante y ligera en lata."
+  },
+  {
+    id: "andina-lata",
+    nombre: "Andina",
+    categoria: "cerveza",
+    formato: "Lata",
+    volumen: "330 ml",
+    precio: 0,
+    disponible: true,
+    imagen: "img/andina-lata.jpg",
+    descripcion: "Cerveza lager en lata, lista para enfriar y entregar."
+  }
+];

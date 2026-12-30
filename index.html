@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Licores | Whiskys y Cervezas</title>
+  <meta name="description" content="Catálogo de whiskys y cervezas disponibles con pedido directo por WhatsApp." />
+  <meta property="og:title" content="Catálogo de Licores — Disponibles y Agotados" />
+  <meta property="og:description" content="Revisa whiskys y cervezas disponibles y pide directo por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <p class="eyebrow">Catálogo Retail · Entrega Rápida</p>
+        <h1>Licores &amp; Cervezas</h1>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-abrir-carrito" class="btn-carrito-top" type="button">
+          Carrito (<span id="carrito-count">0</span>)
+        </button>
+        <a
+          id="wa-header"
+          class="btn-wa-outline"
+          href="https://wa.me/573167987496?text=Hola%2C%20buenas%20tardes.%20Quiero%20consultar%20el%20cat%C3%A1logo."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp 316 798 7496
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filtros de catálogo">
+      <div class="filtros" role="tablist">
+        <button class="filtro-btn activo" type="button" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" type="button" data-filtro="disponibles">Disponibles</button>
+        <button class="filtro-btn" type="button" data-filtro="whisky">Whisky</button>
+        <button class="filtro-btn" type="button" data-filtro="cerveza">Cervezas</button>
+        <button class="filtro-btn" type="button" data-filtro="agotados">Agotados</button>
+      </div>
+      <input
+        id="buscar-producto"
+        class="buscador"
+        type="search"
+        placeholder="Buscar botella, lata, ml o marca..."
+        aria-label="Buscar producto"
+      />
+    </section>
+
+    <section id="catalogo-grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <!-- Fondo oscuro y cajón del carrito -->
+  <div id="carrito-backdrop" class="carrito-backdrop" hidden></div>
+  <aside id="carrito-drawer" class="carrito-drawer" aria-label="Carrito de compras" hidden>
+    <div class="carrito-header">
+      <h2>Tu pedido</h2>
+      <button id="btn-cerrar-carrito" class="btn-cerrar" type="button" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div id="carrito-items" class="carrito-items"></div>
+
+    <div class="carrito-footer">
+      <div class="carrito-total-row">
+        <span>Total estimado</span>
+        <strong id="carrito-total">$0</strong>
+      </div>
+      <label class="carrito-campo">
+        Barrio / Dirección (opcional)
+        <input id="carrito-direccion" type="text" placeholder="Ej. Manga, Bocagrande, Calle 10..." />
+      </label>
+      <a
+        id="btn-enviar-carrito"
+        class="btn-comprar"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Enviar pedido por WhatsApp
+      </a>
+      <button id="btn-vaciar-carrito" class="btn-vaciar" type="button">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="aviso-legal">
+        PROHIBIDO EL EXPENDIO DE BEBIDAS EMBRIAGANTES A MENORES DE EDAD. EL EXCESO DE ALCOHOL ES PERJUDICIAL PARA LA SALUD.
+      </p>
+      <p class="subfooter">Pedidos y confirmaciones por WhatsApp · Precios sujetos a disponibilidad.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante con logo de WhatsApp -->
+  <a
+    id="wa-float"
+    class="wa-float"
+    href="https://wa.me/573167987496?text=Hola%2C%20buenas%20tardes.%20%C2%BFQu%C3%A9%20productos%20tienen%20disponibles%20hoy%3F"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp"
+    title="Chatear por WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.67-1.71A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.86 1.72-2.58 1.83-.68.1-1.54.14-2.48-.16-.57-.18-1.31-.42-2.26-.83-3.98-1.72-6.58-5.76-6.78-6.03-.2-.27-1.62-2.16-1.62-4.12 0-1.96 1.03-2.92 1.39-3.32.36-.4.8-.5 1.06-.5.27 0 .53 0 .76.01.24.01.57-.09.9.68.33.79 1.13 2.75 1.23 2.95.1.2.17.44.03.7-.13.27-.2.44-.4.68-.2.24-.42.53-.6.71-.2.2-.41.42-.18.82.24.4 1.06 1.75 2.28 2.83 1.56 1.39 2.88 1.82 3.29 2.02.4.2.64.17.88-.1.24-.27 1.01-1.18 1.28-1.58.27-.4.54-.33.91-.2.37.13 2.35 1.11 2.75 1.31.4.2.67.3.77.47.1.17.1.98-.22 1.88z"
+      />
+    </svg>
+  </a>
+
+  <script src="data/productos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
