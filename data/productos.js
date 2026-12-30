@@ -91,7 +91,7 @@ const PRODUCTOS = [
     precio: 22000,
     disponible: true,
     imagen: "img/coronita6unds.jpg",
-    descripcion: "Cerveza clara ligera, perfecta para acompañar con limón · A mayor compra, menor precio: six pack $22.000 · Caja $82.000.."
+    descripcion: "A mayor compra, menor precio: six pack $22.000 · Caja $82.000.."
   },
   {
     id: "club-colombia-lata",
