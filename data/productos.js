@@ -84,24 +84,24 @@ const PRODUCTOS = [
   // CERVEZAS
   {
     id: "coronita",
-    nombre: "Coronita",
+    nombre: "Coronita X6 Unds",
     categoria: "cerveza",
     formato: "Botella",
     volumen: "210 ml",
-    precio: 0,
+    precio: 22000,
     disponible: true,
-    imagen: "img/coronita.jpg",
+    imagen: "img/coronita6unds.jpg",
     descripcion: "Cerveza clara ligera, perfecta para acompañar con limón."
   },
   {
     id: "club-colombia-lata",
-    nombre: "Club Colombia",
+    nombre: "Club Colombia X6 Unds",
     categoria: "cerveza",
     formato: "Lata",
     volumen: "330 ml",
-    precio: 0,
+    precio: 22000,
     disponible: true,
-    imagen: "img/club-colombia-lata.jpg",
+    imagen: "img/clubcolombia6unds.jpg",
     descripcion: "Cerveza premium colombiana en lata."
   },
   {
@@ -110,7 +110,7 @@ const PRODUCTOS = [
     categoria: "cerveza",
     formato: "Botella",
     volumen: "250 ml",
-    precio: 0,
+    precio: 85000,
     disponible: true,
     imagen: "img/costenita.jpg",
     descripcion: "Clásica cerveza costeña en botella."
@@ -121,18 +121,18 @@ const PRODUCTOS = [
     categoria: "cerveza",
     formato: "Lata",
     volumen: "330 ml",
-    precio: 0,
+    precio: 47000,
     disponible: true,
     imagen: "img/aguila-light-lata.jpg",
     descripcion: "Opción refrescante y ligera en lata."
   },
   {
-    id: "andina-lata",
-    nombre: "Andina",
+    id: "andina-Ligth-lata",
+    nombre: "Andina Ligth",
     categoria: "cerveza",
     formato: "Lata",
     volumen: "330 ml",
-    precio: 0,
+    precio: 46000,
     disponible: true,
     imagen: "img/andina-lata.jpg",
     descripcion: "Cerveza lager en lata, lista para enfriar y entregar."
