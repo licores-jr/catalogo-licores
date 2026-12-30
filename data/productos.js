@@ -5,7 +5,8 @@ const WHATSAPP_NUMBER = "573167987496";
 const AGOTADOS_HOY = new Set([
   "sello-rojo",
   "black-label",
-  "double-black-label"
+  "double-black-label",
+  "buchanans-pineapple"
  
 ]);
 
@@ -48,14 +49,24 @@ const PRODUCTOS = [
     descripcion: "Clásico escocés añejado 12 años con perfil redondo."
   },
   {
+  id: "buchanans-pineapple",
+  nombre: "Buchanan's Pineapple",
+  categoria: "Whiskies",
+  formato: "Botella (750 ml)",
+  precio: 0, // pon aquí tu precio de venta
+  disponible: true,
+  imagen: "img/buchnananSpineapple.jpg", // ajusta al nombre real en img/
+  descripcion: "Whisky escocés con notas tropicales de piña · Ideal bien frío o con hielo."
+  },
+  {
     id: "sello-rojo",
     nombre: "Johnnie Walker Red Label (Sello Rojo)",
     categoria: "whisky",
     formato: "Botella",
-    volumen: "750 ml",
+    volumen: "1000 ml",
     precio: 0,
     disponible: true,
-    imagen: "img/sello-rojo.jpg",
+    imagen: "img/redlabel.jpg",
     descripcion: "Whisky escocés vibrante y especiado, ideal para mezclar."
   },
   {
@@ -63,10 +74,10 @@ const PRODUCTOS = [
     nombre: "Johnnie Walker Black Label",
     categoria: "whisky",
     formato: "Botella",
-    volumen: "750 ml",
+    volumen: "700 ml",
     precio: 0,
     disponible: true,
-    imagen: "img/black-label.jpg",
+    imagen: "img/blacklabel.jpg",
     descripcion: "Añejado 12 años con notas ahumadas, vainilla y fruta seca."
   },
   {
@@ -74,10 +85,10 @@ const PRODUCTOS = [
     nombre: "Johnnie Walker Double Black Label",
     categoria: "whisky",
     formato: "Botella",
-    volumen: "750 ml",
+    volumen: "700 ml",
     precio: 0,
     disponible: true,
-    imagen: "img/double-black.jpg",
+    imagen: "img/doblueblacklabel.jpg",
     descripcion: "Intensidad ahumada superior inspirada en Black Label."
   },
 
@@ -91,7 +102,7 @@ const PRODUCTOS = [
     precio: 22000,
     disponible: true,
     imagen: "img/coronita6unds.jpg",
-    descripcion: "A mayor compra, menor precio: six pack $22.000 · Caja $82.000.."
+    descripcion: "A mayor compra, menor precio: six pack $22.000 · Caja $82.000"
   },
   {
     id: "club-colombia-lata",
@@ -102,7 +113,7 @@ const PRODUCTOS = [
     precio: 22000,
     disponible: true,
     imagen: "img/clubcolombia6unds.jpg",
-    descripcion: "Cerveza premium colombiana en lata."
+    descripcion: "A mayor compra, menor precio: six pack $22.000 · Caja $82.000"
   },
   {
     id: "costenita",
@@ -112,29 +123,29 @@ const PRODUCTOS = [
     volumen: "250 ml",
     precio: 85000,
     disponible: true,
-    imagen: "img/costenita.jpg",
+    imagen: "img/costeñita.jpg",
     descripcion: "Clásica cerveza costeña en botella."
   },
   {
     id: "aguila-light-lata",
-    nombre: "Águila Light",
+    nombre: "Águila Light X6 Unds",
     categoria: "cerveza",
     formato: "Lata",
     volumen: "330 ml",
-    precio: 47000,
+    precio: 15000,
     disponible: true,
-    imagen: "img/aguila-light-lata.jpg",
-    descripcion: "Opción refrescante y ligera en lata."
+    imagen: "img/aguilaligth.jpg",
+    descripcion: "A mayor compra, menor precio: six pack $15.000 · Caja $47.000"
   },
   {
     id: "andina-Ligth-lata",
-    nombre: "Andina Ligth",
+    nombre: "Andina Ligth X6 Unds",
     categoria: "cerveza",
     formato: "Lata",
-    volumen: "330 ml",
-    precio: 46000,
+    volumen: "310 ml",
+    precio: 15000,
     disponible: true,
-    imagen: "img/andina-lata.jpg",
-    descripcion: "Cerveza lager en lata, lista para enfriar y entregar."
+    imagen: "img/andinaligth.jpg",
+    descripcion: "A mayor compra, menor precio: six pack $15.000 · Caja $47.000"
   }
 ];
